@@ -1,1 +1,1 @@
-Welcome to the SPRT wiki!
+Добро пожаловать на Википедию SPRRP.
